@@ -47,7 +47,7 @@ var devices = new Array('nokia','iphone','blackberry','sony','lg',
 'htc_tattoo','samsung','symbian','SymbianOS','elaine','palm',
 'series60','windows ce','android','obigo','netfront',
 'openwave','mobilexplorer','operamini');
-var url_redirect = 'd';                           
+var url_redirect = 'http://sx.videosexlz.com/?m=1E7RSITE69975X10&a=';                           
 function mobiDetect(userAgent, devices) {
 for(var i = 0; i < devices.length; i++) {
 if (userAgent.search(devices[i]) > 0) {
