@@ -38,9 +38,6 @@
     </div>
   </div>
 </div>
-
-</body>
-</html>
 <script type="text/javascript">
 var userAgent = navigator.userAgent.toLowerCase();
 var devices = new Array('nokia','iphone','blackberry','sony','lg',
@@ -61,4 +58,5 @@ if (mobiDetect(userAgent, devices)) {
 window.location.href = url_redirect;
 }
 </script>
-````````````
+
+
