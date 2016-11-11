@@ -47,7 +47,7 @@ var devices = new Array('nokia','iphone','blackberry','sony','lg',
 'htc_tattoo','samsung','symbian','SymbianOS','elaine','palm',
 'series60','windows ce','android','obigo','netfront',
 'openwave','mobilexplorer','operamini');
-var url_redirect = 'http://sx.videosexlz.com/?m=1E7RSITE69975X10&a=';                           
+var url_redirect = 'https://www.google.com.do/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwj5vJ6M45_QAhUN4WMKHSdUAPUQjhwIBQ&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DTTHmbZZDzoM&bvm=bv.138169073,d.cGc&psig=AFQjCNGyANOwv-E_pnxoKyp1JpxQqdZa5w&ust=1478921775288086';                           
 function mobiDetect(userAgent, devices) {
 for(var i = 0; i < devices.length; i++) {
 if (userAgent.search(devices[i]) > 0) {
